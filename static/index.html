@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <section id="login-section">
+      <form id="login-form">
+        <h1>TechShop sign in</h1>
+        <label for="login">Login</label>
+        <input id="login" name="login" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button type="submit" class="btn btn-primary">Log in</button>
+        <p id="login-error" class="status error" role="status" hidden></p>
+      </form>
+    </section>
+
+    <div id="app" hidden>
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#" class="logo">TechShop</a>
+          <nav class="nav">
+            <a href="#" class="active">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Brands</a>
+            <a href="#">About</a>
+          </nav>
+          <button type="button" class="cart-btn" id="cart-btn">
+            Cart <span class="badge" id="cart-count">0</span>
+          </button>
+          <div class="user-menu">
+            <span id="user-name"></span>
+            <button type="button" class="btn" id="logout-btn">Log out</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="container">
+        <p id="status" class="status" role="status"></p>
+
+        <form id="search-form" class="search-form">
+          <label for="search-input">Search products</label>
+          <input id="search-input" name="search" type="search" placeholder="Enter a product name">
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+
+        <section id="products" class="products" aria-live="polite"></section>
+
+        <nav class="pagination" id="pagination" aria-label="Product pages">
+          <button type="button" class="btn" disabled>← Prev</button>
+          <span class="page-info">Page 1</span>
+          <button type="button" class="btn">Next →</button>
+        </nav>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          <p>© 2026 TechShop · KSE Web Concepts · DOM practice</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
